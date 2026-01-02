@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Preserve & Serve — fine-dining roots meets street-food soul. Bold flavours, fermentation, pickles, smash burgers, toasties, vegan options, and private catering in Cape Town." />
+  <title>Preserve & Serve | Bold Flavour. Small Trailer.</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      /* Brand palette (turquoise + white + charcoal) */
+      --turq: #2EC4C6;         /* primary */
+      --turq-2:#1FB2B4;        /* hover */
+      --ink:  #121417;         /* near-black */
+      --char: #3A3F44;         /* charcoal */
+      --paper:#FFFFFF;         /* white */
+      --mist: #F5F7FA;         /* off-white */
+      --line: rgba(18,20,23,.12);
+      --shadow: 0 18px 50px rgba(18,20,23,.12);
+      --radius: 18px;
+      --radius-sm: 12px;
+
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body{
+      margin:0;
+      font-family: "Montserrat", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--ink);
+      background: radial-gradient(1200px 600px at 20% -10%, rgba(46,196,198,.20), transparent 55%),
+                  radial-gradient(900px 600px at 100% 0%, rgba(46,196,198,.10), transparent 50%),
+                  linear-gradient(180deg, var(--paper), var(--mist));
+      line-height: 1.5;
+    }
+
+    a{ color: inherit; text-decoration: none; }
+    .wrap{ max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 14px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap: 10px;
+      min-width: 220px;
+    }
+    .logo{
+      width: 44px; height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--turq), rgba(46,196,198,.35));
+      display:grid;
+      place-items:center;
+      box-shadow: 0 12px 30px rgba(46,196,198,.25);
+      border: 1px solid rgba(18,20,23,.06);
+    }
+    .logo svg{ width: 28px; height: 28px; }
+    .brand h1{
+      margin: 0;
+      font-size: 14px;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .brand p{
+      margin: 2px 0 0 0;
+      font-size: 12px;
+      color: rgba(18,20,23,.70);
+    }
+
+    .navlinks{
+      display:flex;
+      gap: 18px;
+      align-items:center;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .navlinks a{
+      font-weight: 600;
+      font-size: 13px;
+      color: rgba(18,20,23,.78);
+      padding: 8px 10px;
+      border-radius: 12px;
+    }
+    .navlinks a:hover{
+      background: rgba(46,196,198,.10);
+      color: var(--ink);
+    }
+
+    .cta{
+      display:flex;
+      gap: 10px;
+      align-items:center;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap: 10px;
+      font-weight: 700;
+      border-radius: 14px;
+      padding: 12px 14px;
+      border: 1px solid rgba(18,20,23,.10);
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: 0 10px 30px rgba(18,20,23,.06);
+      cursor: pointer;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      white-space: nowrap;
+    }
+    .btn:hover{ transform: translateY(-1px); }
+    .btn.primary{
+      background: linear-gradient(135deg, var(--turq), var(--turq-2));
+      color: #062728;
+      border-color: rgba(6,39,40,.12);
+      box-shadow: 0 16px 42px rgba(46,196,198,.28);
+    }
+    .btn.primary:hover{ background: linear-gradient(135deg, var(--turq-2), var(--turq)); }
+    .btn.ghost{
+      background: rgba(255,255,255,.5);
+    }
+
+    /* Hero */
+    .hero{
+      padding: 58px 0 26px 0;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .card{
+      background: rgba(255,255,255,.78);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .heroMain{
+      padding: 28px;
+      overflow:hidden;
+      position: relative;
+    }
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: rgba(18,20,23,.74);
+    }
+    .dot{
+      width: 10px; height: 10px;
+      border-radius: 999px;
+      background: var(--turq);
+      box-shadow: 0 0 0 6px rgba(46,196,198,.18);
+    }
+    .heroMain h2{
+      margin: 14px 0 10px 0;
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    .heroMain p{
+      margin: 10px 0 0 0;
+      color: rgba(18,20,23,.78);
+      font-weight: 500;
+      font-size: 15px;
+      max-width: 62ch;
+    }
+
+    .heroActions{
+      display:flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .heroBadges{
+      margin-top: 18px;
+      display:flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px dashed rgba(18,20,23,.20);
+      background: rgba(255,255,255,.55);
+      font-weight: 700;
+      font-size: 12px;
+      color: rgba(18,20,23,.78);
+    }
+    .pill svg{ width: 16px; height: 16px; opacity: .8; }
+
+    .heroMain:before{
+      content:"";
+      position:absolute;
+      inset: -80px -120px auto auto;
+      width: 260px;
+      height: 260px;
+      border-radius: 70px;
+      background: radial-gradient(circle at 30% 30%, rgba(46,196,198,.55), rgba(46,196,198,.05) 60%, transparent 70%);
+      transform: rotate(15deg);
+      pointer-events:none;
+      filter: blur(.2px);
+    }
+
+    .heroSide{
+      padding: 18px;
+      display:flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mini{
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.70);
+      padding: 16px;
+    }
+    .mini h3{
+      margin: 0 0 8px 0;
+      font-size: 14px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .mini p{
+      margin: 0;
+      font-size: 13px;
+      color: rgba(18,20,23,.78);
+    }
+
+    .split{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    /* Sections */
+    section{ padding: 34px 0; }
+    .sectionHead{
+      display:flex;
+      align-items:flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .sectionHead h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing: -0.01em;
+    }
+    .sectionHead p{
+      margin:0;
+      color: rgba(18,20,23,.72);
+      font-weight: 500;
+      font-size: 13px;
+      max-width: 60ch;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .grid2{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .feature{
+      padding: 18px;
+    }
+    .feature h3{
+      margin: 10px 0 6px 0;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .feature p{
+      margin: 0;
+      color: rgba(18,20,23,.74);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .icon{
+      width: 44px; height: 44px;
+      border-radius: 14px;
+      display:grid;
+      place-items:center;
+      background: rgba(46,196,198,.12);
+      border: 1px solid rgba(46,196,198,.22);
+    }
+    .icon svg{ width: 22px; height: 22px; }
+
+    /* Menu */
+    .menuGrid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 14px;
+      align-items:start;
+    }
+    .menuList{
+      padding: 18px;
+    }
+    .menuList .tabs{
+      display:flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .chip{
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(18,20,23,.10);
+      background: rgba(255,255,255,.65);
+      cursor: pointer;
+      user-select: none;
+    }
+    .chip.active{
+      background: rgba(46,196,198,.18);
+      border-color: rgba(46,196,198,.35);
+    }
+
+    .items{
+      display:flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .item{
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.70);
+      padding: 12px 12px;
+      display:grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items:start;
+    }
+    .item h4{
+      margin:0;
+      font-size: 14px;
+    }
+    .item p{
+      margin: 6px 0 0 0;
+      font-size: 13px;
+      color: rgba(18,20,23,.72);
+      font-weight: 500;
+    }
+    .price{
+      font-weight: 900;
+      color: rgba(18,20,23,.82);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    .menuAside{
+      padding: 18px;
+      position: sticky;
+      top: 86px;
+    }
+    .menuAside h3{
+      margin:0 0 8px 0;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+    .note{
+      margin:0 0 14px 0;
+      color: rgba(18,20,23,.72);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .callout{
+      border-radius: var(--radius);
+      border: 1px solid rgba(46,196,198,.30);
+      background: linear-gradient(180deg, rgba(46,196,198,.18), rgba(255,255,255,.65));
+      padding: 14px;
+    }
+    .callout strong{ display:block; margin-bottom: 6px; }
+    .callout small{ color: rgba(18,20,23,.70); font-weight: 600; }
+
+    /* Gallery placeholders */
+    .gallery{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 10px;
+    }
+    .ph{
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(300px 200px at 20% 20%, rgba(46,196,198,.35), transparent 65%),
+        linear-gradient(135deg, rgba(255,255,255,.95), rgba(255,255,255,.55));
+      min-height: 130px;
+      position: relative;
+      overflow: hidden;
+    }
+    .ph:after{
+      content:"Add your photo here";
+      position:absolute;
+      inset:auto 14px 14px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: rgba(18,20,23,.55);
+    }
+    .ph.big{ grid-column: span 7; min-height: 240px; }
+    .ph.med{ grid-column: span 5; min-height: 240px; }
+    .ph.sm{ grid-column: span 4; }
+
+    /* Testimonials */
+    .quote{
+      padding: 18px;
+    }
+    .quote p{
+      margin:0;
+      font-weight: 600;
+      color: rgba(18,20,23,.82);
+      font-size: 14px;
+    }
+    .quote footer{
+      margin-top: 10px;
+      font-size: 12px;
+      color: rgba(18,20,23,.62);
+      font-weight: 700;
+      display:flex;
+      gap: 10px;
+      align-items:center;
+    }
+    .avatar{
+      width: 34px; height: 34px;
+      border-radius: 14px;
+      background: rgba(46,196,198,.18);
+      border: 1px solid rgba(46,196,198,.28);
+      display:grid;
+      place-items:center;
+      font-weight: 900;
+      color: rgba(18,20,23,.75);
+    }
+
+    /* Contact */
+    .contactGrid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+    form{
+      padding: 18px;
+      display:flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    label{
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: rgba(18,20,23,.70);
+    }
+    input, textarea{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(18,20,23,.12);
+      background: rgba(255,255,255,.75);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 14px;
+      outline: none;
+    }
+    textarea{ min-height: 120px; resize: vertical; }
+    input:focus, textarea:focus{
+      border-color: rgba(46,196,198,.55);
+      box-shadow: 0 0 0 6px rgba(46,196,198,.12);
+    }
+
+    .info{
+      padding: 18px;
+      display:flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .info .row{
+      display:flex;
+      gap: 12px;
+      align-items:flex-start;
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.70);
+    }
+    .info .row strong{ display:block; font-size: 14px; }
+    .info .row span{ display:block; font-size: 13px; color: rgba(18,20,23,.72); font-weight: 600; margin-top: 2px; }
+    .tiny{
+      font-size: 12px;
+      color: rgba(18,20,23,.62);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer.site{
+      margin-top: 30px;
+      padding: 30px 0 46px 0;
+      border-top: 1px solid var(--line);
+      background: rgba(255,255,255,.65);
+    }
+    .foot{
+      display:flex;
+      gap: 18px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .foot small{
+      color: rgba(18,20,23,.62);
+      font-weight: 600;
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      .heroGrid{ grid-template-columns: 1fr; }
+      .menuGrid{ grid-template-columns: 1fr; }
+      .menuAside{ position: relative; top: auto; }
+      .grid3{ grid-template-columns: 1fr; }
+      .grid2{ grid-template-columns: 1fr; }
+      .contactGrid{ grid-template-columns: 1fr; }
+      .ph.big, .ph.med, .ph.sm{ grid-column: span 12; }
+      .navlinks{ display:none; }
+      .brand{ min-width: unset; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#top" aria-label="Preserve & Serve home">
+          <div class="logo" aria-hidden="true">
+            <!-- jar icon -->
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 5h10" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M8 5v2c0 .6.4 1 1 1h6c.6 0 1-.4 1-1V5" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M8 8v2c0 .7-.2 1.3-.7 1.8A5 5 0 0 0 6 15.5V18a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-2.5a5 5 0 0 0-1.3-3.7c-.5-.5-.7-1.1-.7-1.8V8" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 15c1.2 1 4.8 1 6 0" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1>Preserve &amp; Serve</h1>
+            <p>Fine-dining roots • Street-food soul</p>
+          </div>
+        </a>
+
+        <nav class="navlinks" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#events">Events & Catering</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cta">
+          <a class="btn ghost" href="https://instagram.com/preserve_and_serve_ct" target="_blank" rel="noreferrer">
+            Instagram
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn primary" href="#contact">Book Us</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="heroGrid">
+          <div class="card heroMain">
+            <div class="kicker"><span class="dot"></span> Cape Town food trailer</div>
+            <h2>Bold flavour.<br/>Small trailer.</h2>
+            <p>
+              I’m a Silwood-trained chef bringing a restaurant-level experience to markets, festivals, and private events.
+              Expect smash burgers and toasties with <b>fermentation, pickles, glazes</b>, and seasoning that hits the mark—every time.
+            </p>
+
+            <div class="heroActions">
+              <a class="btn primary" href="#menu">See the menu</a>
+              <a class="btn" href="#events">Events & catering</a>
+              <a class="btn ghost" href="#contact">Get a quote</a>
+            </div>
+
+            <div class="heroBadges">
+              <span class="pill">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Fine-dining technique
+              </span>
+              <span class="pill">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M6 8h12M8 16h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                No-nonsense menu
+              </span>
+              <span class="pill">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.4 7-11a7 7 0 0 0-14 0c0 6.6 7 11 7 11z" stroke="currentColor" stroke-width="2"/><path d="M12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" fill="currentColor"/></svg>
+                Markets & private events
+              </span>
+              <span class="pill">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M7 11h10M7 15h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M20 7v10a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.5a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Obsessed with service
+              </span>
+            </div>
+          </div>
+
+          <div class="card heroSide">
+            <div class="mini">
+              <h3>What we do</h3>
+              <p>
+                Sourdough toasties • Smash burgers • Loaded fries • Vegan options • Seasonal specials •
+                Pickles, preserves & ferments in everything we can.
+              </p>
+            </div>
+
+            <div class="split">
+              <div class="mini">
+                <h3>Vibe</h3>
+                <p>Restaurant experience in a street-food format.</p>
+              </div>
+              <div class="mini">
+                <h3>Signature</h3>
+                <p>Big flavour, perfect seasoning, crisp textures.</p>
+              </div>
+            </div>
+
+            <div class="mini callout">
+              <strong>Available for:</strong>
+              <small>Festivals • Brand activations • Weddings • Birthdays • Corporate lunches • Private chef-style trailer service</small>
+            </div>
+
+            <div class="mini">
+              <h3>Find us</h3>
+              <p class="tiny">
+                Cape Town, South Africa • Follow pop-up locations on
+                <a href="https://instagram.com/preserve_and_serve_ct" target="_blank" rel="noreferrer" style="font-weight:900; text-decoration: underline;">
+                  @preserve_and_serve_ct
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Fine-dining technique. Street-food energy.</h2>
+            <p>
+              Preserve &amp; Serve is built on classic craft—curing, pickling, fermentation—and the obsession to deliver
+              a clean, delicious, consistent experience, even when the queue is chaos.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 7h14M7 11h10M9 15h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Obsessed with seasoning</h3>
+            <p>Food-truck flavour often misses the mark. We don’t. Everything is built to taste “finished”.</p>
+          </div>
+
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 19c4-1 8-1 12 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 18V6a3 3 0 0 1 6 0v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Ferments & preserves</h3>
+            <p>Pickled onions, preserved figs, tangy cabbage, punchy sauces—bold flavour is our love language.</p>
+          </div>
+
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="2"/><path d="M12 12l4-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 18h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Speed + consistency</h3>
+            <p>Dialled prep, sharp service, and a menu that’s designed to move—without losing quality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Menu highlights</h2>
+            <p>These are crowd favourites and rotating specials. We tailor menus for events and demographics.</p>
+          </div>
+        </div>
+
+        <div class="menuGrid">
+          <div class="card menuList">
+            <div class="tabs" aria-label="Menu categories">
+              <div class="chip active" data-tab="mains">Mains</div>
+              <div class="chip" data-tab="vegan">Vegan</div>
+              <div class="chip" data-tab="snacks">Snacks</div>
+              <div class="chip" data-tab="specials">Specials</div>
+            </div>
+
+            <div class="items" id="tab-mains">
+              <div class="item">
+                <div>
+                  <h4>Italian Blue Smash Burger</h4>
+                  <p>Smashed beef patty, creamed blue cheese, preserved figs, caramelised onions, truffle aioli.</p>
+                </div>
+                <div class="price">From R125</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>Char Siew Pork Toasty</h4>
+                  <p>Five-spice glazed pork neck, fresh slaw, pickled red onions, coriander — on crisp sourdough.</p>
+                </div>
+                <div class="price">From R125</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>The Reuben (Preserve &amp; Serve)</h4>
+                  <p>Beechwood-smoked beef pastrami, braised pickled cabbage, Emmental, Marie Rose, sweet-tangy gherkins.</p>
+                </div>
+                <div class="price">Event menu</div>
+              </div>
+            </div>
+
+            <div class="items" id="tab-vegan" style="display:none;">
+              <div class="item">
+                <div>
+                  <h4>Spicy Tofu Scramble</h4>
+                  <p>Confit cherry tomatoes, rye toast, crunchy pickles &amp; herbs.</p>
+                </div>
+                <div class="price">Market</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>Chickpea Omelette</h4>
+                  <p>Filled with vegan cheese, sautéed onion, tomato &amp; mushrooms — finished with something zingy.</p>
+                </div>
+                <div class="price">Market</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>Vegan loaded fries</h4>
+                  <p>Crisp fries, punchy sauces, pickles, herbs — designed to slap.</p>
+                </div>
+                <div class="price">Event menu</div>
+              </div>
+            </div>
+
+            <div class="items" id="tab-snacks" style="display:none;">
+              <div class="item">
+                <div>
+                  <h4>Loaded Fries</h4>
+                  <p>Choose a vibe: smoky, spicy, cheesy, or tangy — with house pickles and sauces.</p>
+                </div>
+                <div class="price">From R65</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>Spiral Chips</h4>
+                  <p>Crisp, seasoned, and served with a sauce that actually tastes like something.</p>
+                </div>
+                <div class="price">From R45</div>
+              </div>
+            </div>
+
+            <div class="items" id="tab-specials" style="display:none;">
+              <div class="item">
+                <div>
+                  <h4>Charcuterie Tartlet</h4>
+                  <p>Maple-glazed bacon, fried rosemary, mixed-cheese Catalan mousse, preserved figs, balsamic reduction.</p>
+                </div>
+                <div class="price">Limited</div>
+              </div>
+
+              <div class="item">
+                <div>
+                  <h4>Thai Tuna Tartlet</h4>
+                  <p>Thai green mousse, seared tuna, pickled daikon, pickled ginger, five-spice glaze.</p>
+                </div>
+                <div class="price">Limited</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card menuAside">
+            <h3>Menu notes</h3>
+            <p class="note">
+              We keep it tight: fewer items, better execution, faster service, bigger flavour. For events, we’ll tailor
+              price points and portions to fit the crowd.
+            </p>
+
+            <div class="callout">
+              <strong>Dietary friendly</strong>
+              <small>We can do vegan, vegetarian, and “no drama” customisations for events.</small>
+            </div>
+
+            <div style="height:12px"></div>
+
+            <a class="btn primary" href="#contact" style="width:100%;">Request a quote</a>
+            <div style="height:10px"></div>
+            <a class="btn" href="https://instagram.com/preserve_and_serve_ct" target="_blank" rel="noreferrer" style="width:100%;">View latest specials</a>
+
+            <p class="tiny" style="margin-top:12px;">
+              *Prices are placeholders — update them once you lock the market pricing.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS & CATERING -->
+    <section id="events">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Events & catering</h2>
+            <p>From markets to festivals to private functions — we plug in, show up sharp, and feed people properly.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M8 2v3M16 2v3M4 7h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 11h4M6 15h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 5h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Festivals & public events</h3>
+            <p>High volume. High energy. A menu built for speed without sacrificing flavour and texture.</p>
+          </div>
+
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.4 7-11a7 7 0 0 0-14 0c0 6.6 7 11 7 11z" stroke="currentColor" stroke-width="2"/><path d="M9 10h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Private events</h3>
+            <p>Birthdays, weddings, corporate — we tailor the vibe: casual shindig or “chef energy” on wheels.</p>
+          </div>
+
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 18V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12" stroke="currentColor" stroke-width="2"/><path d="M4 12h16" stroke="currentColor" stroke-width="2"/><path d="M8 22h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Brand activations</h3>
+            <p>Clean setup, strong branding, consistent output. “Best thing I’ve tasted” is the goal.</p>
+          </div>
+
+          <div class="card feature">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 7h10M7 12h10M7 17h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7l-4 2V6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Custom menus</h3>
+            <p>Tell us the crowd, budget, and dietary needs — we’ll build a menu that fits and still tastes premium.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Gallery</h2>
+            <p>Drop in your best trailer + food pics here (market shots, close-ups, action service, happy customers).</p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <div class="ph big"></div>
+          <div class="ph med"></div>
+          <div class="ph sm"></div>
+          <div class="ph sm"></div>
+          <div class="ph sm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>What people say</h2>
+            <p>Swap these placeholders with real quotes from customers, event organisers, and market regulars.</p>
+          </div>
+        </div>
+
+        <div class="grid3">
+          <div class="card quote">
+            <p>“Best burger I’ve had from a food trailer — flavour is ridiculous.”</p>
+            <footer><span class="avatar">A</span> Market regular</footer>
+          </div>
+
+          <div class="card quote">
+            <p>“It tastes like a restaurant… but I’m eating it standing in the sun. 10/10.”</p>
+            <footer><span class="avatar">B</span> Event guest</footer>
+          </div>
+
+          <div class="card quote">
+            <p>“Fast service, proper portions, and every bite is seasoned perfectly.”</p>
+            <footer><span class="avatar">C</span> Festival crowd</footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="sectionHead">
+          <div>
+            <h2>Contact & bookings</h2>
+            <p>Tell me your date, location, expected headcount, and the vibe. I’ll reply with options and pricing.</p>
+          </div>
+        </div>
+
+        <div class="contactGrid">
+          <div class="card">
+            <form onsubmit="event.preventDefault(); alert('Form demo only. Wire this to your email service or backend.');">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" placeholder="Your name" required />
+              </div>
+
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@email.com" required />
+              </div>
+
+              <div class="grid2" style="gap:10px;">
+                <div>
+                  <label for="date">Event date</label>
+                  <input id="date" name="date" type="date" />
+                </div>
+                <div>
+                  <label for="guests">Headcount</label>
+                  <input id="guests" name="guests" placeholder="e.g. 120" />
+                </div>
+              </div>
+
+              <div>
+                <label for="message">What are we feeding?</label>
+                <textarea id="message" name="message" placeholder="Tell me the vibe, location, budget range, dietary needs, and whether you want burgers/toasties/fries etc." required></textarea>
+              </div>
+
+              <button class="btn primary" type="submit">Send enquiry</button>
+              <div class="tiny">Tip: link this form to Formspree / Netlify Forms / a simple backend to actually receive emails.</div>
+            </form>
+          </div>
+
+          <div class="card info">
+            <div class="row">
+              <div class="icon" aria-hidden="true" style="width:42px;height:42px;border-radius:16px;">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.5a16 16 0 0 0 6 6l1.1-1.1a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>Phone / WhatsApp</strong>
+                <span>+27 60 526 6641</span>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="icon" aria-hidden="true" style="width:42px;height:42px;border-radius:16px;">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 4h16v16H4V4z" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <span>hello@preserveandserve.co.za <span class="tiny">(replace with your real)</span></span>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="icon" aria-hidden="true" style="width:42px;height:42px;border-radius:16px;">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.4 7-11a7 7 0 0 0-14 0c0 6.6 7 11 7 11z" stroke="currentColor" stroke-width="2"/><path d="M12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" fill="currentColor"/></svg>
+              </div>
+              <div>
+                <strong>Based in</strong>
+                <span>Cape Town, South Africa</span>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="icon" aria-hidden="true" style="width:42px;height:42px;border-radius:16px;">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M7 7h10M7 12h10M7 17h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7l-4 2V6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>Instagram</strong>
+                <span><a href="https://instagram.com/preserve_and_serve_ct" target="_blank" rel="noreferrer" style="text-decoration: underline; font-weight:900;">@preserve_and_serve_ct</a></span>
+              </div>
+            </div>
+
+            <div class="mini callout">
+              <strong>Quick booking checklist</strong>
+              <small>
+                Date • Location • Headcount • Power/water access • Service window • Menu vibe • Dietary needs
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="foot">
+        <div class="brand" style="min-width:auto;">
+          <div class="logo" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 5h10" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M8 5v2c0 .6.4 1 1 1h6c.6 0 1-.4 1-1V5" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M8 8v2c0 .7-.2 1.3-.7 1.8A5 5 0 0 0 6 15.5V18a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-2.5a5 5 0 0 0-1.3-3.7c-.5-.5-.7-1.1-.7-1.8V8" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+              <path d="M9 15c1.2 1 4.8 1 6 0" stroke="#062728" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h1 style="margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;">Preserve &amp; Serve</h1>
+            <p style="margin:2px 0 0 0;font-size:12px;color:rgba(18,20,23,.70);">We preserve more than we serve.</p>
+          </div>
+        </div>
+
+        <small>© <span id="year"></span> Preserve &amp; Serve • Built for markets, festivals & private events</small>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // simple tab switcher
+    const chips = document.querySelectorAll(".chip");
+    const panels = {
+      mains: document.getElementById("tab-mains"),
+      vegan: document.getElementById("tab-vegan"),
+      snacks: document.getElementById("tab-snacks"),
+      specials: document.getElementById("tab-specials"),
+    };
+
+    chips.forEach(chip => {
+      chip.addEventListener("click", () => {
+        chips.forEach(c => c.classList.remove("active"));
+        chip.classList.add("active");
+        const key = chip.dataset.tab;
+
+        Object.keys(panels).forEach(k => {
+          panels[k].style.display = (k === key) ? "flex" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>
